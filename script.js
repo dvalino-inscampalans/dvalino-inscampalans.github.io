@@ -103,3 +103,17 @@ cercador.addEventListener("input", function () {
 });
 
 mostrarArticles(articles);
+
+const netejar = document.getElementById("netejar");
+
+if (netejar) {
+  cercador.addEventListener("input", function () {
+    netejar.hidden = cercador.value === "";
+  });
+
+  netejar.addEventListener("click", function () {
+    cercador.value = "";
+    cercador.dispatchEvent(new Event("input"));
+    cercador.focus();
+  });
+}
