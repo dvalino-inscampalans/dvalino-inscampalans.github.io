@@ -30,13 +30,14 @@ body {
 .logo span { color: var(--primari); }
 
 .navegacio a {
-  text-decoration: none;
+  text-decoration: underline transparent; transition: 0.3s;
   color: var(--text-suau);
   font-weight: 600;
   margin-left: 20px;
 }
 
 .navegacio a.actiu { color: var(--primari); }
+.navegacio a:hover { color: #5b4bff; text-decoration-color: #5b4bff; }
 
 .portada {
   text-align: center;
